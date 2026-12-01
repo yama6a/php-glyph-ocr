@@ -4,7 +4,7 @@ A pure PHP OCR engine for clean rendered text bitmaps, such as the images of Blu
 The engine cuts an image into lines and glyphs and compares each glyph with a database of known glyphs. It reads text that a computer drew, in a font that the database knows. It does not read photos, scans or handwriting.
 
 ## Install
-Needs PHP 8.2 or later with ext-zlib. ext-gd is optional and only needed for `Image::fromGd()`.
+Needs PHP 8.3 or later with ext-zlib. ext-gd is optional and only needed for `Image::fromGd()`.
 
 ```sh
 composer require yama6a/php-glyph-ocr
