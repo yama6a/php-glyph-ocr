@@ -15,7 +15,7 @@ permissions:
 
 jobs:
   php:
-    uses: yama6a/gha/.github/workflows/php-ci.yaml@v2
+    uses: yama6a/gha/.github/workflows/php-ci.yaml@cache-on-php
     with:
       extensions: gd
 
