@@ -146,3 +146,4 @@ This package is a port of the nOCR engine from [Subtitle Edit](https://github.co
 | [Liberation Sans 2.1.5](https://github.com/liberationfonts/liberation-fonts/releases/tag/2.1.5) | SIL Open Font License 1.1 |
 | [Noto Sans 2.015](https://github.com/notofonts/latin-greek-cyrillic/releases/tag/NotoSans-v2.015) | SIL Open Font License 1.1 |
 
+
