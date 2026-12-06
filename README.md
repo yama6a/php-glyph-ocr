@@ -147,3 +147,4 @@ This package is a port of the nOCR engine from [Subtitle Edit](https://github.co
 | [Noto Sans 2.015](https://github.com/notofonts/latin-greek-cyrillic/releases/tag/NotoSans-v2.015) | SIL Open Font License 1.1 |
 
 
+
